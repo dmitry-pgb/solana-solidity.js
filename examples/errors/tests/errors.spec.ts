@@ -43,7 +43,6 @@ describe('Errors', () => {
       8192 * 8
     );
 
-    // call the constructor
     let res = await errors.functions.doRevert(false);
     expect(res[0].toString()).toBe('3124445');
 
